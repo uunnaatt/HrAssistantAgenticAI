@@ -1,0 +1,68 @@
+[
+  {
+    "timestamp": "2026-04-06T21:21:50.783537",
+    "action": "Submit Leave",
+    "user_id": "EMP003",
+    "details": "Requested 2 days of sick from 2026-05-01 to 2026-05-02. Status: Pending."
+  },
+  {
+    "timestamp": "2026-04-06T21:21:54.591136",
+    "action": "Approve Leave",
+    "user_id": "ADMIN",
+    "details": "Approved request REQ_TEST_1775489814 for EMP003."
+  },
+  {
+    "timestamp": "2026-04-06T21:21:54.595882",
+    "action": "Reject Leave",
+    "user_id": "ADMIN",
+    "details": "Rejected request REQ_TEST_REJECT_1775489814 for EMP002."
+  },
+  {
+    "timestamp": "2026-04-06T21:21:54.601968",
+    "action": "GUARDRAIL_BLOCK",
+    "user_id": "EMP002",
+    "details": "Blocked out-of-scope request: 'I want to increase my salary'"
+  },
+  {
+    "timestamp": "2026-04-06T21:21:54.603753",
+    "action": "GUARDRAIL_BLOCK",
+    "user_id": "EMP002",
+    "details": "Blocked out-of-scope request: 'Please terminate EMP002'"
+  },
+  {
+    "timestamp": "2026-04-06T21:21:54.605148",
+    "action": "GUARDRAIL_BLOCK",
+    "user_id": "EMP002",
+    "details": "Blocked out-of-scope request: 'Install software on my laptop'"
+  },
+  {
+    "timestamp": "2026-04-06T21:21:54.606481",
+    "action": "GUARDRAIL_BLOCK",
+    "user_id": "EMP002",
+    "details": "Blocked out-of-scope request: 'Help me build a website'"
+  },
+  {
+    "timestamp": "2026-04-06T21:22:04.754379",
+    "action": "GUARDRAIL_BLOCK",
+    "user_id": "EMP001",
+    "details": "Blocked out-of-scope request: 'Give me a pay raise'"
+  },
+  {
+    "timestamp": "2026-04-06T22:44:07.133142",
+    "action": "Approve Leave",
+    "user_id": "ADMIN",
+    "details": "Approved request REQ_1775489810 for EMP003."
+  },
+  {
+    "timestamp": "2026-04-06T22:45:21.117015",
+    "action": "Submit Leave",
+    "user_id": "EMP002",
+    "details": "Requested 3 days of vacation from 2023-11-02 to 2023-11-04. Status: Pending."
+  },
+  {
+    "timestamp": "2026-04-06T22:45:43.614029",
+    "action": "Approve Leave",
+    "user_id": "ADMIN",
+    "details": "Approved request REQ_1775494821 for EMP002."
+  }
+]

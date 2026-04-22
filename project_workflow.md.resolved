@@ -1,0 +1,81 @@
+# Agentic HR Assistant: 4-Week Development Walksheet
+
+A 4-week timeline (20 working days) perfectly aligns with the implementation roadmap defined in your original Product Concept Document. This provides dedicated focus for each of the 4 Phases, ensuring you build out robust features, comprehensive testing, and stable architecture rather than rushing an MVP.
+
+---
+
+## Week 1 (Phase 1): RAG-Based HR Knowledge Assistant
+
+**Goal:** Provide accurate and context-aware answers to employee HR queries using internal documents.
+
+### Day 1-2: Project Setup & UI Integration
+- Set up a robust backend repository (Node.js/Express or Python/FastAPI/Flask).
+- Convert your static HTML/CSS/JS frontend prototypes into web application templates and serve them using the backend framework.
+- Structure basic REST API routes like `/api/chat`.
+
+### Day 3: Knowledge Base Initialization
+- Gather and clean a dataset of HR Policies (Leave Policy, Conduct Guidelines, Benefits).
+- Write a script to convert these documents into semantic text chunks.
+- Set up a local Vector Database (ChromaDB or FAISS) to store embeddings.
+
+### Day 4-5: Grounded Q&A Generation (RAG Pipeline)
+- Integrate a Large Language Model (e.g., OpenAI API, Anthropic, or local Ollama).
+- Implement Retrieval-Augmented Generation (RAG) logic: Search the DB for relevant policies, append them to the user query, and prompt the LLM to *only* answer using the provided context.
+- Test accuracy to avoid hallucinations.
+
+---
+
+## Week 2 (Phase 2): Tool-Augmented AI Assistant
+
+**Goal:** Enable the assistant to fetch user data and execute direct read/write actions.
+
+### Day 6-7: Authentication & User Context
+- Implement mock user authentication (e.g., hardcoded tokens, or a simple login dropdown) so the backend knows *who* is making the request.
+- Ensure the chat context passes the user's role and Employee ID to the backend logic.
+- Build a mock HRMS database (using JSON files or SQLite) containing employee data and leave balances.
+
+### Day 8-10: Tool Integration (Function Calling)
+- Create internal API endpoints or Python/Node functions representing tools: `get_leave_balance(user_id)` & `submit_leave(user_id, dates)`.
+- Implement **LLM Function Calling**, allowing the assistant to recognize when a user query requires looking up live data rather than searching static policies.
+- Test scenarios: "How much leave do I have?" and establish standard error responses for invalid queries.
+
+---
+
+## Week 3 (Phase 3): Workflow Automation System
+
+**Goal:** Automate standard HR workflows involving multiple sequential steps, strict rules, and human approvals.
+
+### Day 11-12: Workflow Engine Setup
+- Define the multi-step leave approval structure in your backend state-manager.
+- **Conversational Form Filling:** If an employee types, "Book me some sick leave," the workflow engine must automatically prompt for missing information ("For what dates?") rather than failing.
+
+### Day 13-14: Human-in-the-Loop & Admin Features
+- Build a basic Admin UI or terminal console for HR staff to view pending requests.
+- Implement endpoints enabling Admins to "Approve" or "Reject" tasks.
+- Implement a simulated notification mechanism updating the user when the task state changes.
+
+### Day 15: Event Logging & Audit Trailing
+- Crucial for Phase 3: Ensure all sensitive actions (both by the assistant and the Admin) are permanently recorded in an audit log (Text or JSON) for compliance trailing.
+
+---
+
+## Week 4 (Phase 4): Agentic AI HR Assistant
+
+**Goal:** Build a goal-driven system that can reason, plan, adapt, and coordinate tasks autonomously.
+
+### Day 16-17: Agentic Planning (ReAct paradigm)
+- Upgrade the standard chatbot prompt loop to an agentic loop (Reason -> Act -> Observe).
+- System tests: Give the LLM a complex, ambiguous goal like "I need to onboard a new employee." The agent should decompose this into a sub-task checklist (e.g., Retrieve onboarding docs -> Verify equipment list -> Schedule HR orientation) and execute tools iteratively.
+
+### Day 18: Guardrails & Security Policies
+- Implement strict validation to reject out-of-scope requests or sensitive modifications (e.g., The bot must politely refuse "Change my compensation to $100k").
+- Ensure the agent properly and gracefully handles mock API downtime and fallback scenarios.
+
+### Day 19: Comprehensive Testing & Refinement
+- Run end-to-end testing across all 4 phases, tracking where the AI struggles or misinterprets. 
+- Refine the LLM prompts for tone (friendly, professional), accuracy, and latency/speed.
+
+### Day 20: Final Presentation & Documentation
+- Clean up and comment the final codebase.
+- Update your Technical Architecture diagram based on what was actually built.
+- Record an impressive 3-5 minute demo walkthrough showcasing the journey from static policy lookup (Phase 1) to an autonomous planning agent (Phase 4).

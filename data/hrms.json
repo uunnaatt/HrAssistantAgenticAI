@@ -1,0 +1,50 @@
+[
+  {
+    "user_id": "EMP001",
+    "name": "Aarati",
+    "role": "HR Manager",
+    "department": "Human Resources",
+    "employee_id": "EMP001",
+    "leave_balance": {
+      "sick": 5,
+      "vacation": 15,
+      "personal": 3
+    }
+  },
+  {
+    "user_id": "EMP002",
+    "name": "Bikash",
+    "role": "Software Engineer",
+    "department": "Engineering",
+    "employee_id": "EMP002",
+    "leave_balance": {
+      "sick": 1,
+      "vacation": 7,
+      "personal": 2
+    }
+  },
+  {
+    "user_id": "EMP003",
+    "name": "Kamala",
+    "role": "Marketing Analyst",
+    "department": "Marketing",
+    "employee_id": "EMP003",
+    "leave_balance": {
+      "sick": 4,
+      "vacation": 12,
+      "personal": 1
+    }
+  },
+  {
+    "user_id": "EMP004",
+    "name": "Dipesh",
+    "role": "Finance Intern",
+    "department": "Finance",
+    "employee_id": "EMP004",
+    "leave_balance": {
+      "sick": 2,
+      "vacation": 5,
+      "personal": 0
+    }
+  }
+]

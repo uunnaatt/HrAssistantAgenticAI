@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+langchain-huggingface
+langchain-google-genai
+langchain-chroma
+langchain-mistralai
+python-dotenv
+uuid

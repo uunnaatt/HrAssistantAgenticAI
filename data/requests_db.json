@@ -1,0 +1,42 @@
+[
+  {
+    "id": "REQ_1775489810",
+    "user_id": "EMP003",
+    "name": "Kamala",
+    "leave_type": "sick",
+    "start_date": "2026-05-01",
+    "end_date": "2026-05-02",
+    "days": 2,
+    "status": "Approved"
+  },
+  {
+    "id": "REQ_TEST_1775489814",
+    "user_id": "EMP003",
+    "name": "Kamala",
+    "leave_type": "sick",
+    "start_date": "2026-06-01",
+    "end_date": "2026-06-01",
+    "days": 1,
+    "status": "Approved"
+  },
+  {
+    "id": "REQ_TEST_REJECT_1775489814",
+    "user_id": "EMP002",
+    "name": "Bikash",
+    "leave_type": "vacation",
+    "start_date": "2026-07-10",
+    "end_date": "2026-07-11",
+    "days": 2,
+    "status": "Rejected"
+  },
+  {
+    "id": "REQ_1775494821",
+    "user_id": "EMP002",
+    "name": "Bikash",
+    "leave_type": "vacation",
+    "start_date": "2023-11-02",
+    "end_date": "2023-11-04",
+    "days": 3,
+    "status": "Approved"
+  }
+]

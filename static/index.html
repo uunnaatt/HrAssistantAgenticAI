@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aria — Your AI-powered HR Assistant. Ask policy questions, check leave balances, and submit requests instantly.">
+    <title>Aria — HR Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <div class="chat-header">
+            <span>Aria · HR Assistant</span>
+            <div style="display:flex; align-items:center; gap:6px;">
+                <span id="admin-link-container" style="display:none;">
+                    <a href="/admin.html">⚙ Admin</a>
+                </span>
+                <select id="user-select" aria-label="Select user account">
+                    <option value="EMP001">Aarati — HR Manager</option>
+                    <option value="EMP002">Bikash — Engineer</option>
+                    <option value="EMP003">Kamala — Marketing</option>
+                    <option value="EMP004">Dipesh — Finance</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- User info bar -->
+        <div class="user-info-bar" id="user-info-bar" aria-live="polite">
+            Loading profile…
+        </div>
+
+        <!-- Chat messages -->
+        <div class="chat-box" id="chat-box" role="log" aria-label="Chat messages">
+            <div class="message bot-message" id="welcome-msg">
+                👋 Hi! I'm <strong>Aria</strong>, your AI HR Assistant. I can help with leave requests, policy questions, and onboarding. How can I help you today?
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div class="chat-input-container">
+            <input
+                type="text"
+                id="chat-input"
+                class="chat-input"
+                placeholder="Ask about leave, policies, onboarding…"
+                autocomplete="off"
+                aria-label="Message input"
+            >
+            <button id="send-btn" class="send-btn" aria-label="Send message" title="Send">
+                ➤
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

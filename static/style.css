@@ -1,0 +1,184 @@
+/* 
+   HR Assistant — Basic UI Design
+*/
+
+/* ── Reset & base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ── Chat Container ───────────────────────────────────────── */
+.chat-container {
+  width: 100%;
+  max-width: 500px;
+  height: 90vh;
+  min-height: 600px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ── Header ───────────────────────────────────────────────── */
+.chat-header {
+  background-color: #0056b3;
+  color: #ffffff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header > span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#user-select {
+  padding: 5px;
+  font-size: 14px;
+}
+
+#admin-link-container a {
+  color: #fff;
+  text-decoration: underline;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+/* ── User Info Bar ────────────────────────────────────────── */
+.user-info-bar {
+  background-color: #e9ecef;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.user-info-bar span {
+  font-weight: bold;
+}
+
+.leave-chip {
+  background-color: #fff;
+  border: 1px solid #aaa;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* ── Chat Messages ────────────────────────────────────────── */
+.chat-box {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #fafafa;
+}
+
+.message {
+  max-width: 80%;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 15px;
+  line-height: 1.4;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+/* Bot messages */
+.bot-message {
+  background-color: #e2e8f0;
+  color: #333;
+  align-self: flex-start;
+  border: 1px solid #ccc;
+}
+
+/* User messages */
+.user-message {
+  background-color: #0056b3;
+  color: #fff;
+  align-self: flex-end;
+}
+
+/* Typing indicator dots */
+.typing-indicator {
+  padding: 10px 15px;
+  font-style: italic;
+  color: #666;
+}
+.typing-indicator span {
+  display: inline-block;
+}
+
+/* Notification message style */
+.notification-message {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+  align-self: center;
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+/* ── Input Area ───────────────────────────────────────────── */
+.chat-input-container {
+  display: flex;
+  padding: 15px;
+  background-color: #fff;
+  border-top: 1px solid #ccc;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.send-btn {
+  background-color: #0056b3;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: #004494;
+}
+
+/* ── Toast Notifications ──────────────────────────────────── */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #333;
+  color: #fff;
+  padding: 15px;
+  border-radius: 4px;
+  z-index: 1000;
+  font-size: 14px;
+}
